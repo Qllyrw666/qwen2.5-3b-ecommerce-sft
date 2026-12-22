@@ -1,0 +1,7 @@
+Qwen is licensed under the Qwen RESEARCH LICENSE AGREEMENT, Copyright (c) Alibaba Cloud. All Rights Reserved.
+
+Built with Qwen.
+This repository distributes a LoRA adapter created by supervised fine-tuning
+Qwen2.5-3B-Instruct for an e-commerce customer support research example.
+The adapter modifies the q_proj and v_proj projections when loaded.
+The original base model weights are distributed separately by Qwen.

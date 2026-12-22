@@ -1,0 +1,17 @@
+{
+  "best_checkpoint": "checkpoint-240",
+  "best_eval_loss": 0.45697399973869324,
+  "global_step": 240,
+  "epochs": [
+    {
+      "epoch": 1.0,
+      "step": 120,
+      "eval_loss": 0.8736987709999084
+    },
+    {
+      "epoch": 2.0,
+      "step": 240,
+      "eval_loss": 0.45697399973869324
+    }
+  ]
+}
